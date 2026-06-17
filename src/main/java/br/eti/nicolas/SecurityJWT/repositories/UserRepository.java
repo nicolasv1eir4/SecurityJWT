@@ -1,6 +1,6 @@
-package br.eti.fugii.SecurityJWT.repositories;
+package br.eti.nicolas.SecurityJWT.repositories;
 
-import br.eti.fugii.SecurityJWT.entities.User;
+import br.eti.nicolas.SecurityJWT.entities.User;
 import java.util.Optional;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;

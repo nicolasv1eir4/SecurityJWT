@@ -1,9 +1,9 @@
-package br.eti.fugii.SecurityJWT.controller;
+package br.eti.nicolas.SecurityJWT.controller;
 
-import br.eti.fugii.SecurityJWT.entities.AuthRequestDTO;
-import br.eti.fugii.SecurityJWT.entities.AuthResponse;
-import br.eti.fugii.SecurityJWT.entities.User;
-import br.eti.fugii.SecurityJWT.jwt.JwtTokenUtil;
+import br.eti.nicolas.SecurityJWT.entities.AuthRequestDTO;
+import br.eti.nicolas.SecurityJWT.entities.AuthResponse;
+import br.eti.nicolas.SecurityJWT.entities.User;
+import br.eti.nicolas.SecurityJWT.jwt.JwtTokenUtil;
 import jakarta.validation.Valid;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;

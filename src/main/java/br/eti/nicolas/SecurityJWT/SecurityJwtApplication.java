@@ -1,4 +1,4 @@
-package br.eti.fugii.SecurityJWT;
+package br.eti.nicolas.SecurityJWT;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

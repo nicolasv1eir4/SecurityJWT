@@ -1,6 +1,6 @@
-package br.eti.fugii.SecurityJWT.jwt;
+package br.eti.nicolas.SecurityJWT.jwt;
 
-import br.eti.fugii.SecurityJWT.entities.User;
+import br.eti.nicolas.SecurityJWT.entities.User;
 import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;
 import jakarta.servlet.http.HttpServletRequest;

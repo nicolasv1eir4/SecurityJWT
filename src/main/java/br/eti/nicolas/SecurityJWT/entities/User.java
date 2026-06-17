@@ -1,4 +1,4 @@
-package br.eti.fugii.SecurityJWT.entities;
+package br.eti.nicolas.SecurityJWT.entities;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;

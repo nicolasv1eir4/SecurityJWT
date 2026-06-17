@@ -1,7 +1,7 @@
-package br.eti.fugii.SecurityJWT;
+package br.eti.nicolas.SecurityJWT;
 
-import br.eti.fugii.SecurityJWT.jwt.JwtTokenFilter;
-import br.eti.fugii.SecurityJWT.repositories.UserRepository;
+import br.eti.nicolas.SecurityJWT.jwt.JwtTokenFilter;
+import br.eti.nicolas.SecurityJWT.repositories.UserRepository;
 import jakarta.servlet.http.HttpServletResponse;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.context.annotation.Bean;

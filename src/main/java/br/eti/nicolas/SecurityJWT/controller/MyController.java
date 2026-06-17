@@ -1,4 +1,4 @@
-package br.eti.fugii.SecurityJWT.controller;
+package br.eti.nicolas.SecurityJWT.controller;
 
 import java.util.HashMap;
 import java.util.Map;

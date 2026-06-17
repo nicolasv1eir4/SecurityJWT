@@ -1,6 +1,6 @@
-package br.eti.fugii.SecurityJWT.jwt;
+package br.eti.nicolas.SecurityJWT.jwt;
 
-import br.eti.fugii.SecurityJWT.entities.User;
+import br.eti.nicolas.SecurityJWT.entities.User;
 import io.jsonwebtoken.Claims;
 import io.jsonwebtoken.ExpiredJwtException;
 import io.jsonwebtoken.Jwts;
